@@ -1,5 +1,5 @@
 import { useState } from "react";
-import styles from "./styles.module.css";
+import styles from "./GetCep.module.css";
 
 function GetCepButton(props:any){
     const [cep, setCep] = useState(props.cep);
